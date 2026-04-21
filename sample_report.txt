@@ -1,0 +1,50 @@
+ANNUAL BUSINESS INTELLIGENCE REPORT 2024
+Company: TechVision Italy S.p.A.
+Date: December 2024
+
+EXECUTIVE SUMMARY
+TechVision Italy achieved total revenue of €12.4M in 2024, representing a 18.3% growth
+compared to €10.5M in 2023. Net profit reached €2.1M with a profit margin of 16.9%.
+The company expanded its client base from 340 to 412 active clients (+21.2%).
+
+KEY PERFORMANCE INDICATORS
+- Total Revenue: €12.4M (+18.3% YoY)
+- Net Profit: €2.1M (+14.7% YoY)
+- Profit Margin: 16.9%
+- Active Clients: 412 (+21.2% YoY)
+- Employee Count: 87 (+12 new hires)
+- Customer Satisfaction Score: 8.4/10
+- Churn Rate: 4.2% (down from 6.1% in 2023)
+
+REVENUE BY SEGMENT
+1. Enterprise Clients: €7.2M (58% of total) — 12 clients
+2. Mid-Market: €3.8M (31% of total) — 89 clients
+3. SME: €1.4M (11% of total) — 311 clients
+
+TOP PERFORMING REGIONS
+1. North Italy (Milan, Turin): €5.8M — 47% of revenue
+2. Central Italy (Rome, Florence): €4.1M — 33% of revenue
+3. South Italy: €2.5M — 20% of revenue
+
+COST BREAKDOWN
+- Personnel costs: €6.2M (50% of revenue)
+- Technology & Infrastructure: €1.8M (14.5%)
+- Sales & Marketing: €1.1M (8.9%)
+- Operations: €0.9M (7.3%)
+- Other: €0.3M (2.4%)
+
+STRATEGIC HIGHLIGHTS 2024
+- Launched new Power BI dashboard product — generated €890k in first year
+- Expanded to 3 new Italian cities: Bologna, Naples, Palermo
+- Signed 2 enterprise contracts with Italian banking sector (€1.2M combined)
+- Reduced average project delivery time from 14 weeks to 9 weeks
+
+RISKS AND CHALLENGES
+- Increasing competition from international BI vendors entering Italian market
+- Talent shortage in data engineering roles — 4 open positions unfilled for 6+ months
+- Client concentration risk: top 3 clients represent 28% of total revenue
+
+OUTLOOK 2025
+Target revenue: €15M (+21% growth)
+Key investments: AI-powered analytics features, expansion to Sicily and Sardinia
+Planned headcount: +15 employees, focus on data science and cloud roles
